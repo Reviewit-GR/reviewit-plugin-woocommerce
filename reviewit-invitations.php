@@ -3,7 +3,7 @@
  * Plugin Name:       Reviewit Review Invitations for WooCommerce
  * Plugin URI:        https://help.reviewit.gr/connect/platforms/
  * Description:       Invites your customers to review your shop on Reviewit.gr when an order is completed. Sends only the customer's email, first name and order number.
- * Version:           0.1.0
+ * Version:           0.1.1
  * Requires at least: 6.0
  * Requires PHP:      7.4
  * Requires Plugins:  woocommerce
@@ -21,7 +21,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'REVIEWIT_INVITATIONS_VERSION', '0.1.0' );
+define( 'REVIEWIT_INVITATIONS_VERSION', '0.1.1' );
 
 require_once __DIR__ . '/includes/Client.php';
 require_once __DIR__ . '/includes/Sender.php';
